@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TV Garden Live — Setup &amp; Troubleshooting Guide</title>
+<meta name="description" content="Complete setup guide for TV Garden Live, the free live TV app with 12,000+ channels from 220+ countries: install on Android, Android TV, Google TV and Fire TV, build a favourites list, fix buffering, and read the honest privacy notes.">
+<style>
+  :root{
+    --bg:#0d1526; --panel:#16223c; --panel2:#1b2a49; --text:#e8eef7; --muted:#a9bad3;
+    --accent:#ffb347; --accent2:#4cc9f0; --border:#2a3d63; --ok:#57d38c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  header{background:linear-gradient(135deg,#101d38 0%,#1d2f57 60%,#274b7a 100%);padding:48px 20px 36px;text-align:center;border-bottom:3px solid var(--accent)}
+  header .badge{display:inline-block;background:rgba(255,179,71,.15);color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 14px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+  header h1{margin:0 0 10px;font-size:2.1rem;line-height:1.2}
+  header p{margin:0 auto;max-width:640px;color:var(--muted);font-size:1.05rem}
+  .stats{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+  .stat{background:rgba(255,255,255,.06);border:1px solid var(--border);border-radius:12px;padding:12px 20px;min-width:140px}
+  .stat b{display:block;font-size:1.35rem;color:var(--accent)}
+  .stat span{font-size:.82rem;color:var(--muted)}
+  nav{background:var(--panel);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+  nav ul{list-style:none;margin:0 auto;padding:10px 16px;max-width:880px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center}
+  nav a{color:var(--muted);text-decoration:none;font-size:.9rem}
+  nav a:hover{color:var(--accent)}
+  main{max-width:880px;margin:0 auto;padding:28px 20px 60px}
+  section{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px 28px;margin-bottom:22px}
+  h2{margin:0 0 14px;font-size:1.4rem;color:var(--accent2)}
+  h3{margin:20px 0 8px;font-size:1.05rem;color:var(--accent)}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 12px;padding-left:22px}
+  li{margin-bottom:6px}
+  a{color:var(--accent2)}
+  a:hover{color:var(--accent)}
+  code{background:var(--panel2);border:1px solid var(--border);border-radius:6px;padding:2px 8px;font-size:1.05rem;color:var(--accent)}
+  .steps{counter-reset:step;list-style:none;padding-left:0}
+  .steps li{counter-increment:step;position:relative;padding-left:46px;margin-bottom:12px}
+  .steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#1a1206;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .note{background:rgba(76,201,240,.08);border-left:4px solid var(--accent2);border-radius:0 8px 8px 0;padding:12px 16px;margin:14px 0}
+  .warn{background:rgba(255,179,71,.08);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:12px 16px;margin:14px 0}
+  .check{color:var(--ok);font-weight:700}
+  details{border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:10px;background:var(--panel2)}
+  summary{cursor:pointer;font-weight:600}
+  details p{margin-top:10px;color:var(--muted)}
+  .cta{display:block;text-align:center;background:var(--accent);color:#1a1206;font-weight:700;text-decoration:none;border-radius:10px;padding:14px 20px;margin:18px 0 6px;font-size:1.05rem}
+  .cta:hover{background:#ffc478;color:#1a1206}
+  footer{text-align:center;color:var(--muted);font-size:.88rem;padding:26px 20px 40px;border-top:1px solid var(--border)}
+  @media (max-width:600px){header h1{font-size:1.6rem}section{padding:20px 18px}}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="badge">Free Live TV Guide</span>
+  <h1>TV Garden Live — Setup &amp; Troubleshooting Guide</h1>
+  <p>Watch 12,000+ free-to-air live TV channels from 220+ countries on your phone and your television. No sign-up, no ads, no in-app purchases. This page covers installation on every supported device, building a favourites list, fixing the common problems, and the honest privacy notes.</p>
+  <div class="stats">
+    <div class="stat"><b>12,605</b><span>channels listed</span></div>
+    <div class="stat"><b>224</b><span>countries</span></div>
+    <div class="stat"><b>15+</b><span>categories</span></div>
+    <div class="stat"><b>Free</b><span>no account needed</span></div>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#what">What it is</a></li>
+    <li><a href="#android">Android phone</a></li>
+    <li><a href="#tv">Android TV</a></li>
+    <li><a href="#firetv">Fire TV</a></li>
+    <li><a href="#favourites">Favourites</a></li>
+    <li><a href="#buffering">Buffering</a></li>
+    <li><a href="#notworking">Not working</a></li>
+    <li><a href="#privacy">Privacy</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section id="what">
+  <h2>What TV Garden Live is</h2>
+  <p>TV Garden Live is a free Android app that gathers the world's free-to-air television into one place. Public broadcasters and free networks in country after country publish live streams openly — national news, regional stations, documentary, kids', music and free entertainment channels. The app keeps a directory of those public streams, sorts them by country and category, and plays them. It does not host or restream channels itself; if a broadcaster takes a stream down or geo-limits it, that channel stops working accordingly.</p>
+  <p>The app lists <strong>12,000+ channels from 220+ countries</strong> (the in-app counter shows 12,605 channels across 224 countries), organised into 15+ categories. It runs on <strong>Android phones (Android 6.0 and above), Android TV, Google TV and Fire TV</strong>. There is no account to create: the app opens straight to the channel list, and your favourites and recently watched channels are stored on your device.</p>
+  <p>Two things keep the catalogue feeling alive rather than broken. Streams are health-checked automatically, and channels whose sources are offline are hidden instead of shown as dead entries. When a playing stream fails, the player switches to a backup source where one exists.</p>
+  <div class="warn"><strong>The honest boundary:</strong> premium sports leagues and pay-TV networks are not free-to-air anywhere, so they are not in this app or any legitimate free app. Free sport here means national-team matches, public-broadcaster events, athletics, cycling and regional leagues — a real and sizeable amount, but not the subscription leagues. If an app promises "all premium sports free in HD", treat that as a warning sign.</div>
+  <p>TV Garden Live is an independent app by tvgardenlive.app, not affiliated with Famelack or the tv.garden website. Current version: v17.1.</p>
+</section>
+
+<section id="android">
+  <h2>Install on an Android phone</h2>
+  <ol class="steps">
+    <li>Download the app from the official download page (about 32 MB; needs Android 6.0 or above).</li>
+    <li>Open the downloaded file and tap <strong>Install</strong>. If your phone asks whether to allow installs from your browser, allow it for this install — this is the standard Android prompt for apps installed outside an app store.</li>
+    <li>Open TV Garden Live. There is no registration screen — you land directly on the channel list.</li>
+    <li>Search by channel name, or open your country's list and browse by category.</li>
+  </ol>
+  <a class="cta" href="https://tvgardenlive.app/tv-garden-download/">Get the free Android app</a>
+  <p>On the phone, tap a channel to play it. Picture-in-Picture lets a broadcast float in a small window while you use other apps — handy for keeping a news channel on while you answer messages.</p>
+</section>
+
+<section id="tv">
+  <h2>Install on Android TV / Google TV</h2>
+  <ol class="steps">
+    <li>Download the app file on your phone or computer first, or open your TV's browser and visit the download page.</li>
+    <li>If your TV blocks installs from outside its store, allow installs for the app you're installing from (Settings → Apps → Special app access → Install unknown apps) — the exact menu names vary by brand.</li>
+    <li>Install and open TV Garden Live. The interface is built for a remote: large focus targets, predictable rows, country lists you can move through from the sofa.</li>
+    <li>Build your favourites list once (next section) so everyday watching is two clicks, not a scroll through thousands of channels.</li>
+  </ol>
+  <div class="note"><strong>Tip:</strong> if your TV has an Ethernet port, run a cable to it. Live streams are unforgiving of weak Wi-Fi, and a wired connection removes most buffering before it starts.</div>
+</section>
+
+<section id="firetv">
+  <h2>Install on Fire TV (Downloader code)</h2>
+  <p>Fire TV installation uses Amazon's free <strong>Downloader</strong> app and takes about five minutes:</p>
+  <ol class="steps">
+    <li>On your Fire TV, search for and install the <strong>Downloader</strong> app.</li>
+    <li>Open Downloader and enter the code <code>6259049</code>.</li>
+    <li>Downloader fetches the TV Garden Live installer. When it finishes, choose <strong>Install</strong>. If Fire TV asks you to allow installs from Downloader, accept — this is the standard prompt for sideloaded apps.</li>
+    <li>Open TV Garden Live from your apps row. No sign-in: the channel list appears immediately.</li>
+  </ol>
+  <p>Prefer screenshots at every step? The full <a href="https://tvgardenlive.app/tv-garden-on-firestick/">Firestick installation guide</a> walks through the same process with pictures, including how to move the app to your home row for one-click access.</p>
+</section>
+
+<section id="favourites">
+  <h2>Build a favourites list that feels like your old cable guide</h2>
+  <p>Twelve thousand channels is a library, not a habit. Your favourites list is where the habit lives, and ten to twenty channels is the sweet spot:</p>
+  <ul>
+    <li><strong>Start with countries, not channels.</strong> Pick two or three countries you connect to — home, heritage, a language you're learning — and browse their news first.</li>
+    <li><strong>Star generously in week one.</strong> Every channel you enjoy gets a star. Favourites and Recently Watched are stored on your device, so the list is private and instant.</li>
+    <li><strong>Cover the dayparts.</strong> A morning news channel, a documentary channel for evenings, a kids' channel, a music channel for background, and the heritage channels that feel personal.</li>
+    <li><strong>Build on the phone, watch on the TV.</strong> Scrolling and searching are faster on a phone; the television is for watching the finished list on a big screen.</li>
+    <li><strong>Prune monthly.</strong> Channels come and go as broadcasters move streams. A quick tidy keeps the list feeling curated rather than cluttered.</li>
+  </ul>
+</section>
+
+<section id="buffering">
+  <h2>Fix buffering</h2>
+  <p>Buffering has a short list of causes, and the fastest test is this: play a channel from a different country. If it runs smoothly, your app and network are fine and the problem is that one stream — give it 15–20 seconds for a backup source to engage, or try a neighbouring channel.</p>
+  <p>If everything buffers, work through these in order:</p>
+  <ul>
+    <li><strong>Test your real speed on the watching device</strong> at the time buffering happens. HD needs a sustained 5–8 Mbps per stream; stability matters more than the headline number.</li>
+    <li><strong>Fix the Wi-Fi path.</strong> Try the other band (5 GHz is faster, 2.4 GHz reaches further), move the router out of closed cabinets — or run an Ethernet cable to the TV and end the category of problem entirely.</li>
+    <li><strong>Restart the app properly.</strong> Force-stop it (Fire TV: Settings → Applications → Manage Installed Applications → TV Garden Live → Force Stop) rather than just pressing back, which usually only minimises it.</li>
+    <li><strong>Update the app.</strong> Broadcasters change stream addresses constantly; an old version keeps knocking on doors that no longer exist.</li>
+  </ul>
+  <p>The dedicated <a href="https://tvgardenlive.app/tv-garden-buffering/">buffering fixes</a> page goes deeper, with device-by-device steps.</p>
+</section>
+
+<section id="notworking">
+  <h2>When the app is "not working"</h2>
+  <p>Most "not working" reports trace back to a handful of causes. In rough order of how often each is the culprit:</p>
+  <ul>
+    <li><span class="check">One channel dead, others fine?</span> That stream is offline or moved at the broadcaster's end. The app hides offline channels automatically; they usually reappear within days.</li>
+    <li><span class="check">Several channels died around the same time?</span> Stream addresses moved. Update to the latest version (currently v17.1) — installing over your existing copy keeps your favourites.</li>
+    <li><span class="check">Endless loading or channels that won't open?</span> Clear the app cache (Settings → Apps → TV Garden Live → Storage → Clear cache). Clear cache, not Clear data — favourites survive a cache clear.</li>
+    <li><span class="check">Some channels never load while others always do?</span> Check the device clock. Many streams validate against it; set date and time to automatic.</li>
+    <li><span class="check">Stuttering after long sessions on an older box?</span> Free up storage (keep at least 1 GB free) and close background apps. The app itself is only about 32 MB, but the device around it matters.</li>
+  </ul>
+  <p>For the complete walkthrough with screenshots for each device, see the <a href="https://tvgardenlive.app/tv-garden-not-working/">full troubleshooting guide</a>.</p>
+</section>
+
+<section id="privacy">
+  <h2>Privacy, stated plainly</h2>
+  <p>No account doesn't mean no data, and we'd rather say this here than have you find it in a policy page.</p>
+  <ul>
+    <li>The app uses <strong>Firebase Analytics and Crashlytics</strong>, which collect an app instance ID, basic device information, usage events and crash logs. This is how usage is counted and crashes get fixed.</li>
+    <li>There is <strong>no account</strong> and no sign-up. Your <strong>favourites and viewing history are stored on your device</strong> and are not sent anywhere.</li>
+    <li>The app contains <strong>no ads and no in-app purchases</strong>, and no advertising SDKs.</li>
+    <li>Channel streams come from the broadcasters' own public servers; the app's channel list comes from tvgardenlive.app.</li>
+  </ul>
+  <p>We never claim "no data collected", because with Firebase in the app that wouldn't be true. The full policy lives on the TV Garden Live website (link in the footer).</p>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>Is TV Garden Live really free?</summary>
+    <p>Yes. The app is free, with no sign-up, no ads and no in-app purchases. The channels are free-to-air public streams published openly by broadcasters, so no subscription is involved. The honest trade-off is the boundary described above: no premium pay-TV networks, and availability that depends on each broadcaster.</p>
+  </details>
+
+  <details>
+    <summary>Which devices does it run on?</summary>
+    <p>Android phones (Android 6.0 and above), Android TV, Google TV and Fire TV. The TV interface is designed for a remote; the phone version adds Picture-in-Picture.</p>
+  </details>
+
+  <details>
+    <summary>Why did a channel I watched yesterday disappear?</summary>
+    <p>Its stream most likely went offline or changed address at the broadcaster's end, and the app hid it rather than showing a dead entry. Channels commonly reappear within days. If several channels vanish at once, update the app — stream addresses have probably moved.</p>
+  </details>
+
+  <details>
+    <summary>Can I watch premium sports leagues?</summary>
+    <p>No — and be wary of any free app that says otherwise. Premium leagues are pay-TV. What free-to-air does carry: national-team matches, selected tournament games on public broadcasters, athletics, cycling and regional leagues. For one specific premium league, paying for that single service beats a bundle.</p>
+  </details>
+
+  <details>
+    <summary>How much internet speed do I need?</summary>
+    <p>A sustained 5–8 Mbps per HD stream (15–25 Mbps for 4K sources). A wired connection to the TV is the single most reliable upgrade if buffering is your problem.</p>
+  </details>
+
+  <details>
+    <summary>Is watching free-to-air streams legal?</summary>
+    <p>The streams are published openly by broadcasters and official free services for public viewing. TV Garden Live lists and plays those public streams; it does not host, restream or unlock anything. If a broadcaster geo-limits or removes a stream, the app respects that. Availability can vary by country because of broadcaster rights.</p>
+  </details>
+
+  <details>
+    <summary>What data does the app collect?</summary>
+    <p>Firebase Analytics and Crashlytics data: an app instance ID, basic device information, usage events and crash logs. No account is created, and favourites and history never leave your device. See the Privacy section above.</p>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <p>Maintained by the TV Garden Live team · <a href="https://tvgardenlive.app/">tvgardenlive.app</a> · App version v17.1</p>
+  <p>TV Garden Live is an independent app and is not affiliated with Famelack or tv.garden. Channel availability depends on each broadcaster and may vary by country.</p>
+</footer>
+
+</body>
+</html>
